@@ -1,0 +1,17 @@
+{
+  "network": "sepolia",
+  "contractAddress": "0x888D120F18A805C71013e20F7Da224C25e199825",
+  "tokenAuthorityPublicKey": "0x337cB39FF8D1d3F628B7C0a393794fb806617154",
+  "contractOwner": "0x842d803eB7d05D6Aa2DdB8c3Eb912e6d97ce31C4",
+  "deployerAddress": "0x842d803eB7d05D6Aa2DdB8c3Eb912e6d97ce31C4",
+  "deploymentTimestamp": "2025-07-16T19:49:51.759Z",
+  "transactionHash": "0x03ae00f5d44ebc42088aab171099188cd95ac8ff439ac09327d1b75771ea0531",
+  "blockNumber": 8778574,
+  "initialState": {
+    "message": "Welcome to KRNL Token-Gated Contract",
+    "counter": "0"
+  },
+  "verified": true,
+  "verificationTimestamp": "2025-07-16T19:50:57.802Z",
+  "etherscanUrl": "https://sepolia.etherscan.io/address/0x888D120F18A805C71013e20F7Da224C25e199825"
+}

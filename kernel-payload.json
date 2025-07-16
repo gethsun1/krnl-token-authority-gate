@@ -1,0 +1,8 @@
+{
+  "senderAddress": "{{senderAddress}}",
+  "kernelPayload": {
+    "1001": {
+      "functionParams": "{{abiEncoded(0xcaeeb05822d2a57b19b1ef4505f554306681935a50f4bf1a01f10c6e11a5f56)}}"
+    }
+  }
+}
